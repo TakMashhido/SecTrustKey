@@ -14,10 +14,11 @@ site_description: >-
   keys at rest, encrypted microSD backups and a security health check.
 site_author: Koustav Kumar Mondal
 dev_addr: 127.0.0.1:8088
-copyright: "© 2026 Koustav Kumar Mondal · koustav@koustavmondal.com · AGPL-3.0"
+copyright: "© 2026 Koustav Kumar Mondal · contact@koustavmondal.com · AGPL-3.0"
 
 theme:
   name: material
+  custom_dir: overrides                 # SEO: Open Graph cards and schema.org data (overrides/main.html)
   language: en
   font:
     text: Inter
@@ -103,6 +104,16 @@ markdown_extensions:
 
 extra:
   generator: false
+  seo:                                  # read by overrides/main.html
+    image: assets/social-card.jpg
+    image_alt: SecTrustKey on the M5Stack Cardputer ADV, showing the home screen and a FIDO sign-in prompt with Approve and Refuse
+    app:
+      category: SecurityApplication
+      os: M5Stack Cardputer ADV (ESP32-S3), used from Windows, macOS and Linux
+      license: AGPL-3.0
+      about: https://koustavmondal.com/apps/sectrustkey/
+      download: https://github.com/TakMashhido/SecTrustKey/releases/latest
+      keywords: FIDO2 security key, passkey, U2F, WebAuthn, OpenPGP smart card, PIV, TOTP authenticator, M5Stack Cardputer ADV, ESP32-S3, open-source firmware, hardware security key, SSH, Git signing
   social:
     - icon: material/github
       link: https://github.com/TakMashhido/SecTrustKey
